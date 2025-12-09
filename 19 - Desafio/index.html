@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meu site simples</title>
+</head>
+<body>
+
+        <Header>
+        <h1>
+            Bem-vindo ao meu site simples.</h1> 
+   
+    
+
+            <nav>
+                <ul>
+               <li><a href="#inicio">Início</a></li>
+               <li><a href="#lista">Listas</a></li>
+               <li><a href="#tabela">Tabela</a></li>
+               <li><a href="#contato">Contato</a></li>
+               <li><a href="https://www.senac.br"target="_blank" rel="noopener noreferrer">Link externo</a></li>
+          
+         </ul>
+            </nav>
+    </Header>
+    <main id="inicio">
+    <section aria-labelledby="sobre">
+        <h2 id="inicio">
+            <p>
+                Este é um exemplo <strong> somente com HTML</strong> contendo as tags solicitadas:Título,
+                parágrafos,imagens,navegação,listas,âncora,formulários,selection,radio,checkbox,botões,main,
+                section,tabela,header e footer.
+
+             </p>
+
+
+    <figure>
+<img src="https://picsum.photos/800/300"
+     alt="imagem ilustrativa gerada aleatoriamente"
+     width="800" height="300" />
+
+    </figure>
+
+</section>
+<section id="lista" aria-labelledby="listas">
+    <h2 id="lista">Exemplos de Lista</h2>
+
+    <h3>Lista Não Ordenada (ul)</h3>
+    <ul>
+        <li> Item A </li>
+        <li> Item B </li>
+        <li> Item c </li>
+    </ul>
+
+    <h3>Lista Ordenada (ol)</h3>
+    <ol>
+    <li>Passo 1</li>
+    <li>Passo 2</li>
+    <li>Passo 3</li>
+    </ol>
+    </section>
+
+    <section id="tabela" aria-labelleaby="dados">
+        <h2 id="dados">Tabela de Exemplo</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <caption>Usuários cadastrados</caption>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Perfil</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ana</td>
+                    <td>ana@example.com</td>
+                    <td>Admin</td>
+                </tr>
+                <tr>
+                    <td>Bruno</td>
+                    <td>bruno@example.com</td>
+                    <td>Editor</td>
+                </tr>
+                 <tr>
+                    <td>Carla</td>
+                    <td>carla@example.com</td>
+                    <td>Leitora</td>
+                    </tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="contato" aria-labelledby="formtitulo">
+        <h2 id="formtitulo">Formulário de Contato</h2>
+        <form action="#" method="get">
+        <p>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+        </p>
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required />
+        </p>
+        <p>
+            <label for="phone">Telefone:</label>
+            <input type="phone" id="phone" name="phone" placeholder="Seu número" required />
+            
+        </p>
+        <p>
+            <label for="assunto">Assunto:</label>
+            <select id="assunto" name="assunto" required>
+                <option value="" selected disabled>Selecione...</option>
+                <option value="duvida">Dúvidas</option>
+                <option value="sugestao">Sugestões</option>
+                <option value="elogio">Elogios</option>
+                </select>
+        </p>
+        <fieldset>
+            <legend>Como prefere ser contratado?</legend>
+            <label>
+                <input type="radio" name="contato" value="email" required /> Email
+            </label>
+            <label>
+                <input type="radio" name="contato" value="telefone" /> Telefone
+            </label>
+            
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferências</legend>
+            <label>
+                <input type="checkbox" name="novidades" /> Quero receber novidades
+            </label>
+            <label>
+                <input type="checkbox" name="termos" required /> Li e aceito os termos
+            </label>
+        </fieldset>
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
+        </form>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Meu Site Simples, Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
